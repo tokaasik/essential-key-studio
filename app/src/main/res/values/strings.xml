@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Essential Key Studio</string>
+    <string name="accessibility_service_description">Detects Essential Key presses to run the shortcuts you choose. It does not inspect screen content.</string>
+</resources>
